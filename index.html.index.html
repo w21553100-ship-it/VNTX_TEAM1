@@ -1,0 +1,146 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VNTX — تيم التصاميم</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg-1:#07020a;
+  --neon1:#8a2be2;
+  --neon2:#d08cff;
+  --muted:#cfc6dd;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;height:100%;font-family:'Cairo',sans-serif;background:linear-gradient(120deg,var(--bg-1),#12021a 40%,#1a0326 100%);color:#fff;overflow-x:hidden;}
+#canvas-particles{position:fixed;inset:0;z-index:0;pointer-events:none;mix-blend-mode:screen;opacity:0.9}
+.page{position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:18px;}
+.top{text-align:center;margin-top:12px;}
+.top h1{font-size:32px;color:var(--neon2);text-shadow:0 0 18px rgba(208,140,255,0.25),0 0 40px rgba(138,43,226,0.2);}
+.top p{margin:4px 0;color:var(--muted);font-size:16px;}
+.counters{display:flex;justify-content:center;gap:30px;margin-top:12px;}
+.count-card{padding:16px;border:1px solid rgba(255,255,255,0.1);border-radius:14px;text-align:center;background:rgba(255,255,255,0.02);}
+.count-number{font-size:36px;font-weight:800;color:var(--neon2);}
+.count-label{font-size:14px;color:var(--muted);margin-top:4px;}
+.section-title{margin-top:26px;text-align:right}
+.section-title h2{margin:0;font-size:18px;color:#fff}
+.section-sub{color:var(--muted);font-size:13px;margin-top:6px}
+.grid{margin-top:12px;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));}
+.card{background:rgba(255,255,255,0.02);border-radius:14px;padding:12px;text-align:center;border:1px solid rgba(255,255,255,0.03);transition:transform .3s;cursor:pointer;}
+.card:hover{transform:translateY(-6px) scale(1.03);box-shadow:0 16px 48px rgba(138,43,226,0.2);}
+.avatar{width:80px;height:80px;border-radius:50%;overflow:hidden;margin:0 auto 8px;background:linear-gradient(90deg,var(--neon1),var(--neon2));display:flex;align-items:center;justify-content:center;}
+.avatar img{width:100%;height:100%;object-fit:cover;border-radius:50%;}
+.name{font-weight:700}
+.role{color:var(--muted);font-size:12px;margin-top:2px}
+.socials{display:flex;justify-content:center;gap:16px;margin-top:14px}
+.socials a{padding:10px 16px;border-radius:12px;background:linear-gradient(90deg,var(--neon1),var(--neon2));color:#fff;text-decoration:none;font-weight:700;transition:transform .2s;}
+.socials a:hover{transform:translateY(-4px);}
+footer{text-align:center;margin-top:28px;color:var(--muted);font-size:13px;}
+@media(max-width:780px){.grid{grid-template-columns:repeat(auto-fit,minmax(100px,1fr));}.avatar{width:60px;height:60px;}}
+</style>
+</head>
+<body>
+<canvas id="canvas-particles"></canvas>
+<div class="page">
+  <div class="top">
+    <h1>مرحبا بكم في الموقع الرسمي لتيم VNTX</h1>
+    <p>نحن فريق مصممين نقدم تصاميم احترافية</p>
+  </div>
+  <div class="counters">
+    <div class="count-card">
+      <div id="count-designers" class="count-number">0</div>
+      <div class="count-label">+مصممين</div>
+    </div>
+    <div class="count-card">
+      <div id="count-members" class="count-number">0</div>
+      <div class="count-label">+أعضاء</div>
+    </div>
+  </div>
+  <div class="section-title">
+    <h2>Owner</h2>
+  </div>
+  <section class="grid">
+    <div class="card" onclick="window.open('https://www.tiktok.com/@2zdx_?_t=ZS-8z3z41XY9hQ&_r=1','_blank')">
+      <div class="avatar"><img src="zdx.png" alt="ZDX"></div>
+      <div class="name">ZDX</div>
+      <div class="role">مونتاج</div>
+    </div>
+  </section>  <div class="section-title">
+    <h2>أبرز المسؤولين</h2>
+  </div>
+  <section class="grid">
+    <div class="card" onclick="window.open('https://www.tiktok.com/@.d7s6?_t=ZS-8z3z1WHUjEQ&_r=1','_blank')">
+      <div class="avatar"><img src="d7s.png" alt="D7S"></div>
+      <div class="name">D7S</div>
+      <div class="role">مسؤول</div>
+    </div>
+    <div class="card" onclick="window.open('https://www.tiktok.com/@a7ns2?_t=ZS-8z3z2dCchRX&_r=1','_blank')">
+      <div class="avatar"><img src="a7n.png" alt="A7N"></div>
+      <div class="name">A7N</div>
+      <div class="role">مسؤول</div>
+    </div>
+  </section>  <div class="section-title">
+    <h2>أبرز المصممين</h2>
+  </div>
+  <section class="grid">
+    <div class="card" onclick="window.open('https://www.tiktok.com/@k2.wolfer?_t=ZS-8z3ywEYAvZa&_r=1','_blank')">
+      <div class="avatar"><img src="wolfer.png" alt="WOLFER"></div>
+      <div class="name">WOLFER</div>
+      <div class="role">مصممين</div>
+    </div>
+    <div class="card" onclick="window.open('https://www.tiktok.com/@238.l1?_t=ZS-8z3z6LEFNn5&_r=1','_blank')">
+      <div class="avatar"><img src="d7f.png" alt="D7F"></div>
+      <div class="name">D7F</div>
+      <div class="role">مصممين</div>
+    </div>
+    <div class="card" onclick="window.open('https://www.tiktok.com/@xxa1_1?_t=ZS-8z3z74i4Mkh&_r=1','_blank')">
+      <div class="avatar"><img src="xxa.png" alt="XXA"></div>
+      <div class="name">XXA</div>
+      <div class="role">مصممين</div>
+    </div>
+    <div class="card" onclick="window.open('https://www.tiktok.com/@zkrx18?_t=ZS-8z3z9R6FgTI&_r=1','_blank')">
+      <div class="avatar"><img src="lioyd.png" alt="LIOYD"></div>
+      <div class="name">LIOYD</div>
+      <div class="role">مصممين</div>
+    </div>
+    <div class="card" onclick="window.open('https://www.tiktok.com/@ma13rt?_t=ZS-8z3zB9RqVgm&_r=1','_blank')">
+      <div class="avatar"><img src="mbr.png" alt="MBR"></div>
+      <div class="name">MBR</div>
+      <div class="role">مصممين</div>
+    </div>
+    <div class="card" onclick="window.open('https://www.tiktok.com/@vdrb77hv?_t=ZS-8z3zD55YDxq&_r=1','_blank')">
+      <div class="avatar"><img src="tkz.png" alt="TKZ"></div>
+      <div class="name">TKZTKZ</div>
+      <div class="role">مصممين</div>
+    </div>
+    <div class="card" onclick="window.open('https://www.tiktok.com/@.nsj__?_t=ZS-8z3zFSFMN6t&_r=1','_blank')">
+      <div class="avatar"><img src="nsj.png" alt="NSJ"></div>
+      <div class="name">NSJ</div>
+      <div class="role">مصممين</div>
+    </div>
+  </section>  <div class="section-title">
+    <h2>حساباتنا في مواقع التواصل الإجتماعي</h2>
+  </div>
+  <div class="socials">
+    <a href="https://www.tiktok.com/@teamvx1top?_t=ZS-8z40ExnNxZq&_r=1" target="_blank">TikTok</a>
+    <a href="https://discord.gg/vxtm" target="_blank">Discord</a>
+    <a href="https://t.me/teamvx1" target="_blank">Telegram</a>
+    <a href="https://x.com/VntxT36007?t=g43YHgTxezuQ_JUc9XNReA&s=09" target="_blank">X / Twitter</a>
+  </div>  <footer>© VNTX — كل الحقوق محفوظة</footer>
+</div><script>
+// PARTICLES EFFECT
+(()=>{
+  const canvas=document.getElementById('canvas-particles'),ctx=canvas.getContext('2d');
+  let w=canvas.width=innerWidth,h=canvas.height=innerHeight,particles=[];
+  const count=Math.round((w*h)/90000);
+  function rand(min,max){return Math.random()*(max-min)+min}
+  function resize(){w=canvas.width=innerWidth;h=canvas.height=innerHeight;particles.length=0;for(let i=0;i<count;i++){particles.push({x:rand(0,w),y:rand(0,h),r:rand(0.6,2.6),vx:rand(-0.15,0.15),vy:rand(-0.2,0.2),hue:rand(240,300)})}}
+  function step(){ctx.clearRect(0,0,w,h);for(let p of particles){p.x+=p.vx;p.y+=p.vy;if(p.x<-10)p.x=w+10;if(p.x>w+10)p.x=-10;if(p.y<-10)p.y=h+10;if(p.y>h+10)p.y=-10;ctx.beginPath();const g=ctx.createRadialGradient(p.x,p.y,p.r/2,p.x,p.y,p.r*8);g.addColorStop(0,`hsla(${p.hue},80%,70%,0.18)`);g.addColorStop(1,`hsla(${p.hue},60%,50%,0)`);ctx.fillStyle=g;ctx.fillRect(p.x-p.r*8,p.y-p.r*8,p.r*16,p.r*16);ctx.beginPath();ctx.fillStyle=`hsla(${p.hue},80%,70%,0.95)`;ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill()}requestAnimationFrame(step)}
+  resize();window.addEventListener('resize',resize);step();
+})();
+
+// COUNT UP
+function animateCount(el,start,end,duration){let startTime=null;function stepCount(ts){if(!startTime)startTime=ts;const progress=Math.min((ts-startTime)/duration,1);const eased=1-Math.pow(1-progress,3);el.textContent=Math.floor(start+(end-start)*eased).toLocaleString();if(progress<1)requestAnimationFrame(stepCount)}requestAnimationFrame(stepCount)}
+document.addEventListener('DOMContentLoaded',()=>{animateCount(document.getElementById('count-designers'),0,100,3000);animateCount(document.getElementById('count-members'),0,700,3000);});
+</script></body>
+</html>
